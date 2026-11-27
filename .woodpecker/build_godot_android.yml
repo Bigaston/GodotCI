@@ -4,8 +4,8 @@ when:
 
 matrix:
   GODOT_VERSION:
-    - 4.7.1-stable
-    - 4.8-beta2
+    - 4.7.2-stable
+    - 4.8-beta5
 
 steps:
   - name: Build v${GODOT_VERSION}
